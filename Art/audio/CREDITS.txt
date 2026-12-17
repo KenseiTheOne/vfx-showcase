@@ -1,0 +1,11 @@
+Real recordings layered into sfx_explosion and sfx_debris by mix_real_sfx.py
+(Freesound, CC0 1.0 - no attribution required, credited anyway). The files are in fs/,
+with their metadata in fs/index.json:
+
+- Explosion004.wav - klangfabrik - https://freesound.org/people/klangfabrik/sounds/220062/ - main hit
+- Large explosion - SamsterBirdies - https://freesound.org/people/SamsterBirdies/sounds/592000/ - low end / body (<250 Hz)
+- Flame Burst - magnuswaker - https://freesound.org/people/magnuswaker/sounds/592572/ - flame roar
+- Bricks/Stones/Rocks/Gravel Falling - iwanPlays - https://freesound.org/people/iwanPlays/sounds/567249/ - debris
+
+All other clips in Assets/VfxShowcase/Audio (sfx_charge, sfx_launch, sfx_fire_loop) are
+synthesized by synth_sfx.py; sfx_embers is a trimmed synth crackle from synth_backup/sfx_embers.wav.
